@@ -37,8 +37,8 @@
     <text class="muted" x="816" y="91" text-anchor="end">FEB 2026</text></g>
   <g><title>MaloneTalk/DataAgent: 47 PRs; latest opened 2026-12-05</title>
     <text class="name" x="24" y="117">MaloneTalk/DataAgent</text>
-    <text class="muted" x="430" y="117" text-anchor="end">81 <tspan class="star">★</tspan></text>
-    <circle class="open" cx="466" cy="113" r="4"><title>#202 · open</title></circle>
+    <text class="muted" x="430" y="117" text-anchor="end">82 <tspan class="star">★</tspan></text>
+    <circle class="merged" cx="466" cy="113" r="4"><title>#202 · merged</title></circle>
     <circle class="merged" cx="480" cy="113" r="4"><title>#200 · merged</title></circle>
     <circle class="merged" cx="494" cy="113" r="4"><title>#198 · merged</title></circle>
     <circle class="merged" cx="508" cy="113" r="4"><title>#193 · merged</title></circle>

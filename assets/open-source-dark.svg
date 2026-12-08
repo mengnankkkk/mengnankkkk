@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="378" viewBox="0 0 840 378" role="img" aria-label="mengnankkkk open source contributions">
-  <title>mengnankkkk: 177 public PRs across 20 external repositories</title>
+  <title>mengnankkkk: 178 public PRs across 20 external repositories</title>
   <desc>Repositories ranked by PR count. Each dot is one PR; +N counts additional PRs. Latest is the month the newest PR was opened.</desc>
   <style>
     text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace}
@@ -14,44 +14,44 @@
   </style>
   <rect class="panel" x="1" y="1" width="838" height="376" rx="14"/>
   <text class="heading" x="24" y="33">OPEN SOURCE CONTRIBUTIONS</text>
-  <text class="meta" x="816" y="33" text-anchor="end">20 repositories · 177 PRs</text>
+  <text class="meta" x="816" y="33" text-anchor="end">20 repositories · 178 PRs</text>
   <text class="meta" x="430" y="62" text-anchor="end">STARS</text>
   <text class="meta" x="476" y="62">PRs</text>
   <text class="meta" x="816" y="62" text-anchor="end">LATEST</text>
+  <g><title>MaloneTalk/DataAgent: 48 PRs; latest opened 2026-12-07</title>
+    <text class="name" x="24" y="91">MaloneTalk/DataAgent</text>
+    <text class="muted" x="430" y="91" text-anchor="end">82 <tspan class="star">★</tspan></text>
+    <circle class="merged" cx="466" cy="87" r="4"><title>#216 · merged</title></circle>
+    <circle class="merged" cx="480" cy="87" r="4"><title>#202 · merged</title></circle>
+    <circle class="merged" cx="494" cy="87" r="4"><title>#200 · merged</title></circle>
+    <circle class="merged" cx="508" cy="87" r="4"><title>#198 · merged</title></circle>
+    <circle class="merged" cx="522" cy="87" r="4"><title>#193 · merged</title></circle>
+    <circle class="merged" cx="536" cy="87" r="4"><title>#192 · merged</title></circle>
+    <circle class="merged" cx="550" cy="87" r="4"><title>#191 · merged</title></circle>
+    <circle class="merged" cx="564" cy="87" r="4"><title>#190 · merged</title></circle>
+    <circle class="merged" cx="578" cy="87" r="4"><title>#188 · merged</title></circle>
+    <circle class="merged" cx="592" cy="87" r="4"><title>#186 · merged</title></circle>
+    <circle class="merged" cx="606" cy="87" r="4"><title>#183 · merged</title></circle>
+    <circle class="merged" cx="620" cy="87" r="4"><title>#182 · merged</title></circle>
+    <text class="muted" x="640" y="91">+36</text>
+    <text class="muted" x="816" y="91" text-anchor="end">DEC 2026</text></g>
   <g><title>alibaba/spring-ai-alibaba: 47 PRs; latest opened 2026-02-14</title>
-    <text class="name" x="24" y="91">alibaba/spring-ai-alibaba</text>
-    <text class="muted" x="430" y="91" text-anchor="end">11.2K <tspan class="star">★</tspan></text>
-    <circle class="closed" cx="466" cy="87" r="4"><title>#4306 · closed</title></circle>
-    <circle class="closed" cx="480" cy="87" r="4"><title>#4198 · closed</title></circle>
-    <circle class="closed" cx="494" cy="87" r="4"><title>#4155 · closed</title></circle>
-    <circle class="merged" cx="508" cy="87" r="4"><title>#4121 · merged</title></circle>
-    <circle class="merged" cx="522" cy="87" r="4"><title>#4111 · merged</title></circle>
-    <circle class="merged" cx="536" cy="87" r="4"><title>#4079 · merged</title></circle>
-    <circle class="merged" cx="550" cy="87" r="4"><title>#4067 · merged</title></circle>
-    <circle class="merged" cx="564" cy="87" r="4"><title>#4045 · merged</title></circle>
-    <circle class="merged" cx="578" cy="87" r="4"><title>#3974 · merged</title></circle>
-    <circle class="merged" cx="592" cy="87" r="4"><title>#3969 · merged</title></circle>
-    <circle class="closed" cx="606" cy="87" r="4"><title>#3957 · closed</title></circle>
-    <circle class="closed" cx="620" cy="87" r="4"><title>#3945 · closed</title></circle>
-    <text class="muted" x="640" y="91">+35</text>
-    <text class="muted" x="816" y="91" text-anchor="end">FEB 2026</text></g>
-  <g><title>MaloneTalk/DataAgent: 47 PRs; latest opened 2026-12-05</title>
-    <text class="name" x="24" y="117">MaloneTalk/DataAgent</text>
-    <text class="muted" x="430" y="117" text-anchor="end">82 <tspan class="star">★</tspan></text>
-    <circle class="merged" cx="466" cy="113" r="4"><title>#202 · merged</title></circle>
-    <circle class="merged" cx="480" cy="113" r="4"><title>#200 · merged</title></circle>
-    <circle class="merged" cx="494" cy="113" r="4"><title>#198 · merged</title></circle>
-    <circle class="merged" cx="508" cy="113" r="4"><title>#193 · merged</title></circle>
-    <circle class="merged" cx="522" cy="113" r="4"><title>#192 · merged</title></circle>
-    <circle class="merged" cx="536" cy="113" r="4"><title>#191 · merged</title></circle>
-    <circle class="merged" cx="550" cy="113" r="4"><title>#190 · merged</title></circle>
-    <circle class="merged" cx="564" cy="113" r="4"><title>#188 · merged</title></circle>
-    <circle class="merged" cx="578" cy="113" r="4"><title>#186 · merged</title></circle>
-    <circle class="merged" cx="592" cy="113" r="4"><title>#183 · merged</title></circle>
-    <circle class="merged" cx="606" cy="113" r="4"><title>#182 · merged</title></circle>
-    <circle class="merged" cx="620" cy="113" r="4"><title>#181 · merged</title></circle>
+    <text class="name" x="24" y="117">alibaba/spring-ai-alibaba</text>
+    <text class="muted" x="430" y="117" text-anchor="end">11.2K <tspan class="star">★</tspan></text>
+    <circle class="closed" cx="466" cy="113" r="4"><title>#4306 · closed</title></circle>
+    <circle class="closed" cx="480" cy="113" r="4"><title>#4198 · closed</title></circle>
+    <circle class="closed" cx="494" cy="113" r="4"><title>#4155 · closed</title></circle>
+    <circle class="merged" cx="508" cy="113" r="4"><title>#4121 · merged</title></circle>
+    <circle class="merged" cx="522" cy="113" r="4"><title>#4111 · merged</title></circle>
+    <circle class="merged" cx="536" cy="113" r="4"><title>#4079 · merged</title></circle>
+    <circle class="merged" cx="550" cy="113" r="4"><title>#4067 · merged</title></circle>
+    <circle class="merged" cx="564" cy="113" r="4"><title>#4045 · merged</title></circle>
+    <circle class="merged" cx="578" cy="113" r="4"><title>#3974 · merged</title></circle>
+    <circle class="merged" cx="592" cy="113" r="4"><title>#3969 · merged</title></circle>
+    <circle class="closed" cx="606" cy="113" r="4"><title>#3957 · closed</title></circle>
+    <circle class="closed" cx="620" cy="113" r="4"><title>#3945 · closed</title></circle>
     <text class="muted" x="640" y="117">+35</text>
-    <text class="muted" x="816" y="117" text-anchor="end">DEC 2026</text></g>
+    <text class="muted" x="816" y="117" text-anchor="end">FEB 2026</text></g>
   <g><title>spring-ai-alibaba/DataAgent: 31 PRs; latest opened 2026-05-26</title>
     <text class="name" x="24" y="143">spring-ai-alibaba/DataAgent</text>
     <text class="muted" x="430" y="143" text-anchor="end">2.9K <tspan class="star">★</tspan></text>

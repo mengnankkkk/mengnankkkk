@@ -21,7 +21,7 @@
   <g><title>MaloneTalk/DataAgent: 52 PRs; latest opened 2026-12-19</title>
     <text class="name" x="24" y="91">MaloneTalk/DataAgent</text>
     <text class="muted" x="430" y="91" text-anchor="end">87 <tspan class="star">★</tspan></text>
-    <circle class="open" cx="466" cy="87" r="4"><title>#272 · open</title></circle>
+    <circle class="merged" cx="466" cy="87" r="4"><title>#272 · merged</title></circle>
     <circle class="merged" cx="480" cy="87" r="4"><title>#268 · merged</title></circle>
     <circle class="merged" cx="494" cy="87" r="4"><title>#221 · merged</title></circle>
     <circle class="merged" cx="508" cy="87" r="4"><title>#220 · merged</title></circle>

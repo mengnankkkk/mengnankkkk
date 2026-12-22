@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="378" viewBox="0 0 840 378" role="img" aria-label="mengnankkkk open source contributions">
-  <title>mengnankkkk: 182 public PRs across 20 external repositories</title>
+  <title>mengnankkkk: 183 public PRs across 20 external repositories</title>
   <desc>Repositories ranked by PR count. Each dot is one PR; +N counts additional PRs. Latest is the month the newest PR was opened.</desc>
   <style>
     text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace}
@@ -14,26 +14,26 @@
   </style>
   <rect class="panel" x="1" y="1" width="838" height="376" rx="14"/>
   <text class="heading" x="24" y="33">OPEN SOURCE CONTRIBUTIONS</text>
-  <text class="meta" x="816" y="33" text-anchor="end">20 repositories · 182 PRs</text>
+  <text class="meta" x="816" y="33" text-anchor="end">20 repositories · 183 PRs</text>
   <text class="meta" x="430" y="62" text-anchor="end">STARS</text>
   <text class="meta" x="476" y="62">PRs</text>
   <text class="meta" x="816" y="62" text-anchor="end">LATEST</text>
-  <g><title>MaloneTalk/DataAgent: 52 PRs; latest opened 2026-12-19</title>
+  <g><title>MaloneTalk/DataAgent: 53 PRs; latest opened 2026-12-21</title>
     <text class="name" x="24" y="91">MaloneTalk/DataAgent</text>
-    <text class="muted" x="430" y="91" text-anchor="end">87 <tspan class="star">★</tspan></text>
-    <circle class="merged" cx="466" cy="87" r="4"><title>#272 · merged</title></circle>
-    <circle class="merged" cx="480" cy="87" r="4"><title>#268 · merged</title></circle>
-    <circle class="merged" cx="494" cy="87" r="4"><title>#221 · merged</title></circle>
-    <circle class="merged" cx="508" cy="87" r="4"><title>#220 · merged</title></circle>
-    <circle class="merged" cx="522" cy="87" r="4"><title>#216 · merged</title></circle>
-    <circle class="merged" cx="536" cy="87" r="4"><title>#202 · merged</title></circle>
-    <circle class="merged" cx="550" cy="87" r="4"><title>#200 · merged</title></circle>
-    <circle class="merged" cx="564" cy="87" r="4"><title>#198 · merged</title></circle>
-    <circle class="merged" cx="578" cy="87" r="4"><title>#193 · merged</title></circle>
-    <circle class="merged" cx="592" cy="87" r="4"><title>#192 · merged</title></circle>
-    <circle class="merged" cx="606" cy="87" r="4"><title>#191 · merged</title></circle>
-    <circle class="merged" cx="620" cy="87" r="4"><title>#190 · merged</title></circle>
-    <text class="muted" x="640" y="91">+40</text>
+    <text class="muted" x="430" y="91" text-anchor="end">90 <tspan class="star">★</tspan></text>
+    <circle class="merged" cx="466" cy="87" r="4"><title>#285 · merged</title></circle>
+    <circle class="merged" cx="480" cy="87" r="4"><title>#272 · merged</title></circle>
+    <circle class="merged" cx="494" cy="87" r="4"><title>#268 · merged</title></circle>
+    <circle class="merged" cx="508" cy="87" r="4"><title>#221 · merged</title></circle>
+    <circle class="merged" cx="522" cy="87" r="4"><title>#220 · merged</title></circle>
+    <circle class="merged" cx="536" cy="87" r="4"><title>#216 · merged</title></circle>
+    <circle class="merged" cx="550" cy="87" r="4"><title>#202 · merged</title></circle>
+    <circle class="merged" cx="564" cy="87" r="4"><title>#200 · merged</title></circle>
+    <circle class="merged" cx="578" cy="87" r="4"><title>#198 · merged</title></circle>
+    <circle class="merged" cx="592" cy="87" r="4"><title>#193 · merged</title></circle>
+    <circle class="merged" cx="606" cy="87" r="4"><title>#192 · merged</title></circle>
+    <circle class="merged" cx="620" cy="87" r="4"><title>#191 · merged</title></circle>
+    <text class="muted" x="640" y="91">+41</text>
     <text class="muted" x="816" y="91" text-anchor="end">DEC 2026</text></g>
   <g><title>alibaba/spring-ai-alibaba: 47 PRs; latest opened 2026-02-14</title>
     <text class="name" x="24" y="117">alibaba/spring-ai-alibaba</text>
@@ -88,7 +88,7 @@
     <text class="muted" x="816" y="169" text-anchor="end">MAR 2026</text></g>
   <g><title>exbin/bined: 6 PRs; latest opened 2025-10-05</title>
     <text class="name" x="24" y="195">exbin/bined</text>
-    <text class="muted" x="430" y="195" text-anchor="end">64 <tspan class="star">★</tspan></text>
+    <text class="muted" x="430" y="195" text-anchor="end">65 <tspan class="star">★</tspan></text>
     <circle class="merged" cx="466" cy="191" r="4"><title>#34 · merged</title></circle>
     <circle class="merged" cx="480" cy="191" r="4"><title>#32 · merged</title></circle>
     <circle class="merged" cx="494" cy="191" r="4"><title>#29 · merged</title></circle>
